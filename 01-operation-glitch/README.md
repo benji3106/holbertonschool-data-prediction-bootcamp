@@ -56,3 +56,42 @@ pip install -r requirements.txt
 ├── requirements.txt
 └── README.md
 ```
+
+## Chargement dans MongoD
+
+### Démarrer MongoDB
+
+Depuis le dossier `01-operation-glitch` :
+
+```bash
+docker compose up -d
+docker compose ps        # le service mongodb doit être "Up" avec 127.0.0.1:27017->27017/tcp
+```
+
+> ⚠️ Si un MongoDB est déjà installé localement et écoute sur le port 27017, arrêtez-le avant
+> (`sudo systemctl stop mongod` sous Linux/WSL), sinon le conteneur ne pourra pas publier son port.
+
+### Installer la dépendance Python
+
+`pymongo` est listé dans `requirements.txt` :
+
+```bash
+pip install -r requirements.txt
+```
+
+### Charger les données
+
+Exécutez le notebook `notebooks/01_data_cleaning.ipynb` jusqu'à la section **8. Chargement MongoDB**.
+Les documents sont chargés dans la base `retro_games`, collection `clean_games`.
+Le chargement est rejouable : la collection est vidée puis remplie à chaque exécution.
+
+### Consulter les données
+
+Dans **MongoDB Compass**, connectez-vous à `mongodb://localhost:27017`,
+puis ouvrez `retro_games` → `clean_games` → onglet **Documents**.
+
+### Arrêter MongoDB
+
+```bash
+docker compose stop
+```
