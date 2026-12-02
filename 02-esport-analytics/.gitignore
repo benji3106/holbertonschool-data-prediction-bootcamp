@@ -1,0 +1,19 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fichiers système (macOS / Windows / WSL)
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+
+# Archives téléchargées
+*.zip
