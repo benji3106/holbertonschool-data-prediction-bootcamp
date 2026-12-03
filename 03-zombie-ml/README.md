@@ -46,9 +46,19 @@ python -m pip check              # aucun conflit attendu
 └── README.md
 ```
 
-## Limites du modèle
+## Résultats et limites du modèle
+
+Sur le jeu test (200 fiches, dont 58 survivants) :
+
+| Modèle | Accuracy | Rappel des survivants |
+|---|---|---|
+| Baseline (toujours « mort ») | 0,71 | 0,00 |
+| Régression logistique (retenue) | 0,74 | 0,48 |
+| Arbre de décision | 0,66 | 0,45 |
+
 - Les 1 000 observations et le scénario sont **entièrement fictifs**.
-- Une prédiction de classe (0 ou 1) **n'est pas une probabilité réelle de survie**.
-- Un bon score sur ce jeu de données **ne prouve pas** que le modèle fonctionnerait dans la réalité.
-- Les associations observées (arme, vitesse, rations…) **ne démontrent pas de causalité**.
-- Ce projet sert à découvrir le Machine Learning et ses limites, **pas à prendre des décisions concernant de vraies personnes**.
+- Le modèle retenu ne retrouve que 28 survivants sur 58 et produit 22 faux positifs.
+- L'arbre de décision sans limite de profondeur surapprend (100 % sur le train, 66 % sur le test).
+- Le jeu test, limité à 200 fiches, a aussi servi à choisir le modèle : les scores ne sont pas une mesure indépendante.
+- Une prédiction de classe **n'est pas une probabilité réelle de survie**, et les associations observées **ne démontrent pas de causalité**.
+- Ce projet sert à découvrir le Machine Learning, **pas à prendre des décisions concernant de vraies personnes**.
