@@ -1,0 +1,1001 @@
+age,speed_kmh,weapon,rations,survived
+25,12.63,Shotgun,3,0
+58,13.25,Shotgun,9,0
+75,5.91,Crossbow,3,0
+58,4.25,Baseball Bat,4,0
+37,10.47,Katana,13,0
+12,17.38,Shotgun,15,1
+33,15.75,Pistol,8,1
+65,7.76,Baseball Bat,7,0
+65,2.0,Shotgun,4,0
+64,12.37,Katana,14,0
+58,15.01,Pistol,14,1
+13,18.66,Crossbow,2,1
+52,8.75,Katana,5,0
+62,9.75,Pistol,4,0
+19,16.28,Crossbow,9,1
+50,6.42,Crossbow,10,0
+13,14.14,Baseball Bat,4,0
+69,10.41,Crossbow,6,0
+68,9.69,Crossbow,11,0
+63,5.07,Shotgun,9,1
+54,7.61,Katana,4,0
+48,13.77,Shotgun,2,0
+51,12.7,None,10,0
+32,7.84,Pistol,0,0
+45,4.63,Shotgun,9,0
+26,15.57,Crossbow,1,0
+45,10.23,Crossbow,11,1
+27,14.71,Katana,9,0
+12,12.17,Katana,10,0
+41,15.75,Baseball Bat,9,1
+29,15.51,Crossbow,12,1
+43,13.2,Pistol,10,0
+36,9.77,Baseball Bat,14,1
+66,2.0,Katana,2,1
+66,11.17,Shotgun,15,1
+21,21.63,Baseball Bat,12,0
+62,7.57,Baseball Bat,15,0
+68,8.15,Crossbow,15,0
+65,8.97,Shotgun,4,0
+74,11.23,Crossbow,14,0
+27,18.27,Crossbow,6,0
+16,15.69,Crossbow,5,0
+59,9.37,Pistol,13,1
+59,9.38,None,9,1
+31,10.48,Pistol,11,0
+59,8.05,Baseball Bat,9,0
+30,17.66,Shotgun,13,1
+51,10.1,Baseball Bat,6,0
+74,6.33,Pistol,3,0
+20,11.47,Pistol,13,0
+51,12.14,None,14,0
+60,4.61,Katana,4,0
+70,7.87,Katana,14,1
+53,9.84,Pistol,13,0
+62,3.37,Baseball Bat,1,0
+68,10.61,Crossbow,8,0
+33,13.91,Crossbow,0,0
+51,16.38,None,3,0
+22,19.83,Shotgun,1,0
+36,11.16,Katana,0,1
+35,11.62,Pistol,8,0
+43,8.88,Crossbow,14,1
+53,5.64,Katana,1,0
+14,12.53,Baseball Bat,13,0
+15,18.33,None,10,1
+23,9.86,Pistol,3,0
+48,13.96,Shotgun,5,1
+23,17.91,Shotgun,9,0
+33,16.06,Pistol,10,1
+19,17.0,Baseball Bat,12,1
+30,11.69,Katana,10,1
+27,17.88,Pistol,6,1
+42,10.95,Katana,12,0
+46,4.42,Pistol,10,0
+64,8.37,Pistol,15,1
+41,10.27,Pistol,8,0
+24,19.88,Shotgun,4,1
+64,7.34,Katana,2,0
+38,13.54,Shotgun,11,1
+33,15.57,Shotgun,13,0
+69,6.4,Pistol,0,0
+49,10.89,Crossbow,5,1
+73,8.93,Baseball Bat,8,0
+60,5.8,Baseball Bat,6,0
+48,9.29,Pistol,5,0
+20,12.1,Baseball Bat,2,0
+27,19.91,Shotgun,8,0
+38,11.29,None,10,0
+55,9.57,Crossbow,8,0
+69,5.4,Baseball Bat,7,0
+53,9.48,Baseball Bat,6,0
+54,7.99,Pistol,4,0
+12,14.79,None,15,0
+13,10.48,Crossbow,5,0
+74,2.14,Katana,2,0
+21,13.52,None,0,0
+68,5.01,Crossbow,3,0
+60,4.99,None,11,0
+13,12.63,Pistol,14,0
+36,8.82,Katana,0,1
+14,18.98,Baseball Bat,11,1
+50,6.52,Crossbow,7,0
+75,4.06,Baseball Bat,1,0
+38,12.19,Pistol,6,0
+62,13.65,Pistol,8,0
+75,2.0,Shotgun,6,0
+34,14.63,Pistol,4,0
+28,18.51,Baseball Bat,7,0
+47,10.67,Shotgun,0,0
+44,8.69,Crossbow,14,1
+66,7.48,Crossbow,1,0
+53,14.98,Katana,13,1
+71,4.95,Katana,11,0
+17,18.71,Crossbow,7,1
+65,8.78,None,14,0
+62,12.3,Shotgun,10,1
+15,14.66,Crossbow,7,0
+66,6.35,Pistol,7,0
+54,15.12,Baseball Bat,2,0
+24,16.48,Pistol,15,1
+15,14.5,None,10,0
+43,14.82,Pistol,15,1
+55,12.77,Pistol,10,0
+42,15.04,Pistol,14,0
+69,3.15,None,3,0
+19,12.89,Pistol,12,0
+20,13.03,Shotgun,1,0
+68,5.06,Pistol,9,0
+67,4.98,Pistol,3,0
+18,12.59,Baseball Bat,12,0
+64,9.21,Shotgun,0,0
+71,8.28,Katana,3,0
+15,14.0,Katana,10,0
+25,14.72,Pistol,0,0
+20,18.83,None,6,0
+28,15.13,Crossbow,8,1
+73,9.21,Crossbow,14,0
+29,13.49,Pistol,1,0
+67,8.84,None,11,0
+30,19.03,Shotgun,15,1
+55,2.17,Baseball Bat,11,0
+30,13.03,Pistol,7,0
+18,16.38,Katana,11,1
+37,17.24,Crossbow,6,0
+55,10.61,Shotgun,15,0
+71,6.95,None,10,0
+54,15.03,None,9,0
+32,18.42,Pistol,14,0
+17,11.79,Katana,7,0
+40,13.35,Crossbow,7,0
+39,14.28,Shotgun,15,0
+54,15.36,Crossbow,12,1
+35,16.6,Pistol,11,1
+57,9.29,Pistol,3,0
+68,8.06,Shotgun,11,1
+15,8.35,Shotgun,6,1
+40,15.91,Baseball Bat,5,1
+43,14.34,Shotgun,6,1
+45,15.64,Pistol,0,0
+29,14.77,Katana,3,1
+38,13.78,Baseball Bat,14,1
+59,7.76,Crossbow,5,0
+67,4.16,Crossbow,2,0
+28,13.59,Shotgun,6,0
+59,3.74,Baseball Bat,13,0
+43,15.14,Pistol,6,0
+49,4.68,Shotgun,10,1
+47,17.7,Shotgun,15,1
+22,10.11,Katana,2,1
+61,13.3,Crossbow,11,0
+71,4.08,Shotgun,10,0
+73,8.08,Crossbow,15,0
+63,6.14,Crossbow,1,0
+37,18.62,Katana,7,1
+51,10.93,Katana,12,0
+59,12.42,Baseball Bat,2,0
+22,15.63,Baseball Bat,14,1
+41,13.86,None,1,0
+55,11.85,Katana,14,1
+64,6.61,Baseball Bat,15,0
+60,5.16,Pistol,5,0
+45,8.1,Crossbow,2,0
+22,15.55,Baseball Bat,2,0
+41,11.33,Pistol,3,1
+16,7.76,None,6,0
+54,11.74,Baseball Bat,9,0
+47,7.94,Shotgun,4,0
+45,8.52,Pistol,9,0
+56,9.68,Katana,12,0
+13,10.9,Katana,4,0
+41,13.17,Shotgun,6,0
+71,12.72,Crossbow,14,0
+22,14.26,Baseball Bat,6,0
+65,4.82,Shotgun,14,0
+15,14.54,Baseball Bat,4,0
+28,13.07,Baseball Bat,0,0
+57,9.67,Baseball Bat,7,0
+63,9.35,Crossbow,9,0
+14,13.69,None,1,0
+31,14.97,Baseball Bat,12,0
+38,13.98,Katana,2,0
+36,18.59,Katana,3,1
+69,6.44,Crossbow,9,0
+25,16.38,Crossbow,5,1
+74,8.8,Pistol,5,0
+61,10.21,Baseball Bat,6,0
+20,13.93,Katana,1,1
+13,16.31,Shotgun,10,0
+64,5.59,Katana,5,0
+28,14.72,None,13,0
+20,12.69,Katana,6,1
+38,15.13,Baseball Bat,13,0
+72,10.17,Shotgun,9,0
+70,7.67,Baseball Bat,6,0
+30,15.23,Katana,2,0
+43,9.77,None,10,0
+74,4.09,Katana,14,0
+23,12.02,Baseball Bat,14,0
+50,4.47,Katana,5,0
+34,13.03,None,13,0
+35,13.11,Crossbow,3,0
+17,20.92,Shotgun,5,1
+49,15.89,Crossbow,2,0
+39,14.87,Katana,13,0
+27,21.85,Baseball Bat,2,0
+53,14.57,Katana,14,1
+38,7.38,None,1,0
+21,18.4,Crossbow,14,1
+63,10.53,Shotgun,12,1
+44,11.33,Pistol,4,0
+71,2.55,Katana,14,1
+43,14.19,Crossbow,14,1
+47,5.36,Shotgun,5,0
+24,15.74,Shotgun,9,1
+62,6.75,Shotgun,2,0
+13,9.82,Crossbow,8,0
+57,13.17,Shotgun,6,0
+39,13.08,Katana,1,0
+25,16.52,Katana,9,1
+12,16.12,Pistol,12,0
+43,12.37,Baseball Bat,7,0
+14,15.15,Katana,0,0
+55,12.45,Shotgun,2,1
+24,17.5,Crossbow,5,0
+17,15.26,Katana,3,0
+53,15.75,None,6,0
+62,12.33,Katana,3,0
+25,15.74,Baseball Bat,10,1
+63,5.67,Crossbow,10,1
+39,15.12,Katana,7,1
+47,12.25,Crossbow,11,1
+39,18.33,Katana,9,1
+75,8.96,Pistol,5,0
+24,18.09,None,10,0
+61,8.84,Crossbow,4,0
+52,7.97,Crossbow,15,1
+14,13.21,None,14,0
+41,14.23,None,0,0
+27,10.41,Baseball Bat,7,0
+43,16.13,None,2,1
+59,15.4,Katana,9,1
+60,3.17,Shotgun,1,1
+68,3.2,Crossbow,10,0
+52,11.29,Crossbow,1,0
+65,6.25,Crossbow,9,0
+41,13.58,Crossbow,10,0
+38,13.18,None,1,0
+43,9.33,Crossbow,7,0
+60,12.87,None,10,0
+12,14.79,Pistol,15,0
+36,12.12,Pistol,4,0
+28,19.92,Pistol,5,0
+38,11.87,Shotgun,2,0
+71,3.07,Baseball Bat,5,0
+43,12.95,Katana,5,0
+50,12.06,Baseball Bat,14,0
+37,15.2,Baseball Bat,15,1
+58,11.49,Katana,12,1
+68,8.95,Katana,13,0
+73,7.83,Pistol,12,0
+22,13.68,Baseball Bat,4,0
+34,12.16,Baseball Bat,12,0
+70,9.23,Baseball Bat,12,0
+73,7.13,Pistol,10,0
+72,9.06,Shotgun,4,0
+12,8.28,Pistol,11,0
+65,6.5,Katana,11,0
+51,16.52,Crossbow,2,0
+16,15.86,Pistol,12,0
+32,15.49,Shotgun,13,0
+56,11.92,None,15,0
+59,15.83,Crossbow,1,0
+66,13.79,Crossbow,7,0
+16,9.46,Baseball Bat,0,0
+30,11.37,Baseball Bat,14,0
+30,10.16,Baseball Bat,7,0
+32,12.36,Pistol,3,0
+61,8.96,Katana,2,0
+36,14.53,Katana,5,0
+44,7.61,Crossbow,9,0
+60,3.4,None,9,0
+23,13.31,Pistol,11,0
+46,14.55,Crossbow,6,0
+62,11.87,Crossbow,9,1
+33,19.52,Katana,0,1
+65,7.9,None,13,0
+67,10.08,Shotgun,5,0
+29,18.23,Shotgun,15,1
+26,14.31,Katana,6,1
+19,15.96,Crossbow,5,0
+36,15.78,Baseball Bat,13,1
+25,13.27,Crossbow,5,1
+22,20.33,Katana,3,1
+55,9.88,Pistol,7,0
+24,16.06,Pistol,1,1
+12,10.56,Crossbow,1,0
+12,11.06,Katana,8,0
+72,2.0,Baseball Bat,13,0
+55,10.17,Baseball Bat,7,0
+63,15.92,Katana,1,0
+54,7.14,Pistol,0,0
+63,17.33,Crossbow,4,1
+27,19.84,None,8,0
+43,10.98,Baseball Bat,14,0
+72,6.68,None,13,0
+12,12.99,Crossbow,10,1
+58,14.52,Pistol,10,0
+41,14.35,None,15,0
+22,18.95,Baseball Bat,13,0
+72,7.67,Crossbow,3,0
+49,10.86,None,6,0
+16,15.18,Shotgun,15,1
+50,9.78,Crossbow,14,1
+69,2.84,Pistol,15,0
+42,15.04,Shotgun,6,1
+23,11.1,Pistol,13,0
+15,13.19,Shotgun,10,0
+47,10.28,Shotgun,8,0
+27,17.53,Crossbow,4,0
+74,10.89,Pistol,10,0
+20,18.61,Crossbow,10,1
+60,11.02,Crossbow,13,0
+40,11.11,Baseball Bat,3,0
+26,15.25,Pistol,10,0
+36,12.81,Crossbow,3,0
+28,13.99,Baseball Bat,12,0
+12,12.19,Baseball Bat,1,0
+36,12.51,Katana,13,1
+58,7.98,Crossbow,4,0
+40,15.86,Pistol,12,1
+70,3.84,Baseball Bat,4,0
+49,9.01,Shotgun,15,0
+30,10.25,None,9,0
+16,18.45,None,10,1
+27,13.21,Baseball Bat,15,0
+39,15.18,Katana,9,1
+60,10.43,Pistol,10,1
+38,17.36,Crossbow,7,0
+18,13.97,Shotgun,15,0
+50,8.16,Crossbow,5,0
+62,3.93,Baseball Bat,13,0
+56,2.0,Katana,12,1
+48,11.88,Baseball Bat,6,0
+62,10.93,Pistol,4,0
+18,16.02,Crossbow,9,1
+32,10.01,None,4,0
+73,9.52,Baseball Bat,4,0
+37,11.51,Crossbow,0,0
+25,13.28,Crossbow,4,0
+66,5.64,Crossbow,5,0
+24,16.04,Baseball Bat,15,1
+18,10.15,Pistol,10,0
+31,14.69,Crossbow,12,1
+27,16.89,Shotgun,12,1
+34,17.52,Crossbow,12,0
+23,16.13,Katana,12,1
+68,3.38,Baseball Bat,0,0
+22,15.85,Pistol,15,0
+40,9.82,Pistol,15,0
+24,12.45,None,5,0
+67,3.51,Baseball Bat,4,0
+20,9.27,Crossbow,5,0
+14,12.1,Katana,15,1
+27,18.99,Shotgun,3,1
+35,20.77,Pistol,14,0
+27,13.88,Pistol,4,0
+32,17.86,Pistol,8,0
+16,13.02,Pistol,3,0
+58,4.45,None,5,0
+12,15.5,Shotgun,9,1
+49,11.9,Crossbow,14,1
+74,11.65,Crossbow,10,0
+57,5.0,None,6,0
+17,22.79,Shotgun,1,1
+50,15.78,Shotgun,4,1
+39,13.15,None,11,0
+66,6.9,Pistol,8,0
+32,12.45,Katana,14,1
+44,12.53,Crossbow,13,0
+30,14.45,None,6,0
+46,13.34,Crossbow,6,0
+32,13.72,Katana,4,1
+67,11.84,Katana,0,0
+43,12.78,Pistol,8,0
+26,15.03,Crossbow,13,1
+23,18.67,Baseball Bat,10,0
+30,10.13,Shotgun,8,1
+60,10.02,Shotgun,12,0
+27,15.68,Shotgun,9,1
+74,2.0,Pistol,11,0
+48,6.27,None,8,0
+18,17.63,Shotgun,10,0
+61,11.69,Shotgun,11,0
+63,8.92,Katana,4,0
+31,19.95,Crossbow,4,1
+46,13.12,Pistol,11,0
+43,16.15,Crossbow,13,0
+35,15.26,Katana,11,1
+48,10.57,Baseball Bat,13,0
+41,9.63,Baseball Bat,2,0
+64,6.39,Baseball Bat,2,0
+21,14.43,Crossbow,7,0
+33,18.49,None,1,1
+48,13.71,None,15,0
+13,14.59,Katana,4,0
+27,18.21,Katana,0,1
+12,14.98,Crossbow,13,0
+56,10.59,Shotgun,1,0
+33,9.9,Crossbow,7,0
+58,12.82,Shotgun,11,0
+66,6.42,Katana,12,1
+26,19.07,Baseball Bat,7,0
+27,19.16,Baseball Bat,9,1
+45,9.99,Shotgun,0,0
+62,11.45,Shotgun,9,0
+16,13.12,Katana,15,1
+12,12.33,None,14,0
+57,10.37,Pistol,0,0
+35,14.85,Katana,11,1
+67,7.72,Katana,6,1
+31,10.8,Katana,3,0
+12,13.04,Shotgun,8,0
+62,15.44,Baseball Bat,9,0
+35,5.65,None,8,0
+68,10.01,Crossbow,14,0
+57,12.77,Crossbow,13,1
+37,9.52,Pistol,6,0
+29,13.79,Katana,13,0
+16,11.2,Shotgun,6,0
+46,17.36,Pistol,13,1
+75,9.31,Crossbow,4,0
+63,11.85,None,12,0
+25,16.36,Pistol,4,1
+13,17.54,Crossbow,7,1
+55,9.98,Katana,0,0
+49,15.28,Baseball Bat,15,1
+66,7.35,Shotgun,4,0
+35,11.96,Shotgun,8,0
+45,17.43,Crossbow,7,0
+66,7.74,Shotgun,15,0
+25,13.3,Crossbow,5,0
+31,12.07,Shotgun,3,1
+16,11.48,Baseball Bat,6,0
+66,10.33,Pistol,6,0
+18,14.3,Katana,13,1
+41,19.69,Shotgun,10,1
+19,18.36,None,13,0
+50,11.77,Pistol,8,0
+56,14.01,Crossbow,13,1
+18,13.11,Shotgun,1,1
+53,4.84,Shotgun,9,1
+24,12.83,Katana,5,1
+74,6.64,Baseball Bat,10,0
+24,15.13,Crossbow,0,0
+28,17.87,Baseball Bat,11,0
+58,9.03,Crossbow,11,1
+47,13.84,Shotgun,12,1
+25,20.5,Shotgun,3,1
+36,13.42,Shotgun,14,0
+21,16.87,None,10,1
+72,2.0,Shotgun,4,1
+36,13.43,Katana,8,0
+56,6.1,Baseball Bat,14,0
+27,16.04,Katana,2,1
+14,14.51,Shotgun,8,0
+28,16.1,Baseball Bat,1,0
+19,13.36,Crossbow,6,0
+62,15.5,Katana,2,1
+61,5.0,None,12,0
+46,7.81,Shotgun,5,1
+39,18.16,None,0,0
+70,4.89,None,8,0
+40,10.17,Baseball Bat,8,0
+33,21.31,Shotgun,1,1
+49,14.16,Pistol,4,0
+47,9.82,Shotgun,8,0
+18,15.25,Crossbow,7,0
+38,19.24,None,3,1
+56,11.87,Crossbow,11,0
+45,15.86,Crossbow,4,0
+49,13.61,Baseball Bat,1,0
+13,16.39,Baseball Bat,7,0
+47,11.72,Shotgun,8,0
+25,16.03,Crossbow,12,0
+44,13.0,Crossbow,6,0
+40,15.2,Baseball Bat,8,1
+62,7.75,Shotgun,14,1
+67,7.97,Baseball Bat,4,0
+23,14.67,Katana,5,0
+34,14.55,Shotgun,15,0
+35,10.25,Crossbow,9,1
+32,22.42,Shotgun,12,1
+36,11.6,Pistol,4,1
+43,11.32,Katana,12,1
+29,12.74,Crossbow,0,0
+60,10.85,Katana,0,1
+13,13.01,Crossbow,1,0
+22,12.51,Baseball Bat,4,0
+13,15.57,Pistol,3,0
+55,12.37,Crossbow,2,0
+73,6.2,None,14,0
+51,8.81,Baseball Bat,15,1
+19,21.37,None,8,0
+27,16.62,Pistol,1,1
+49,7.38,Pistol,13,1
+40,17.24,Pistol,7,0
+30,12.43,Baseball Bat,9,1
+61,17.03,Crossbow,3,0
+26,16.04,Shotgun,3,0
+48,14.44,Baseball Bat,2,0
+27,9.36,Baseball Bat,2,0
+31,10.95,Shotgun,13,1
+35,18.0,Crossbow,13,1
+50,11.95,None,9,0
+25,22.13,Baseball Bat,15,0
+45,13.46,Crossbow,2,0
+31,15.24,Crossbow,4,1
+61,13.94,Katana,15,0
+26,18.83,None,13,0
+47,11.01,Shotgun,2,1
+28,12.12,Shotgun,12,1
+75,2.0,Katana,15,0
+64,6.89,None,10,0
+43,8.84,Katana,13,1
+75,13.79,None,7,0
+65,6.05,None,7,0
+42,10.57,Baseball Bat,0,0
+14,9.24,Baseball Bat,15,0
+26,15.0,Pistol,11,1
+29,13.21,Baseball Bat,14,1
+65,13.21,Shotgun,6,0
+19,15.31,Crossbow,4,1
+30,14.97,Katana,0,0
+66,7.4,Baseball Bat,1,0
+21,17.56,Katana,5,1
+58,8.04,Shotgun,2,1
+13,15.6,None,13,1
+35,18.84,Katana,4,0
+50,12.38,Katana,13,0
+68,6.65,Crossbow,0,0
+31,11.94,Pistol,1,0
+34,13.37,None,5,0
+66,9.49,Crossbow,14,0
+45,7.4,None,9,0
+66,10.29,Shotgun,8,0
+60,9.62,Shotgun,6,0
+19,14.35,Shotgun,12,1
+21,13.22,Crossbow,14,0
+63,6.97,Katana,5,1
+59,10.99,Crossbow,13,1
+25,15.62,Pistol,2,1
+54,8.7,Pistol,7,0
+25,17.41,Pistol,6,0
+51,12.32,Shotgun,6,0
+16,10.45,Shotgun,8,1
+17,16.11,None,15,1
+52,18.11,Pistol,9,1
+57,11.01,Baseball Bat,12,0
+52,5.5,Katana,11,0
+24,16.33,Baseball Bat,13,0
+24,10.31,None,4,0
+60,18.5,Katana,1,1
+31,21.51,Crossbow,14,1
+23,13.6,Crossbow,7,0
+30,8.26,Crossbow,5,0
+55,7.36,Katana,4,1
+58,8.86,None,13,1
+61,3.51,Shotgun,6,0
+21,14.99,Shotgun,15,1
+13,13.04,Shotgun,9,0
+23,15.98,Katana,3,1
+33,15.09,Baseball Bat,5,1
+58,6.5,Baseball Bat,2,1
+70,4.44,Baseball Bat,15,0
+68,7.54,Crossbow,4,0
+74,4.31,Pistol,11,0
+63,11.12,Katana,4,0
+52,10.71,Baseball Bat,2,0
+69,12.8,Baseball Bat,1,0
+19,17.26,Crossbow,7,0
+13,16.91,Shotgun,3,1
+32,15.0,None,12,0
+40,13.47,Katana,14,0
+56,14.99,Katana,14,0
+71,5.67,Pistol,2,0
+25,17.64,Katana,13,1
+54,9.4,Pistol,10,0
+74,5.39,Shotgun,15,1
+70,3.49,Pistol,4,0
+30,12.77,Crossbow,6,0
+16,11.42,None,12,1
+58,11.18,Katana,15,1
+39,16.32,Pistol,13,1
+34,13.92,Pistol,4,1
+63,9.09,Pistol,9,0
+69,6.74,Katana,6,0
+45,9.57,Shotgun,1,1
+66,10.39,Baseball Bat,9,0
+56,11.76,Katana,15,1
+32,8.92,Crossbow,13,0
+61,7.95,Pistol,6,0
+30,12.35,Baseball Bat,10,1
+70,5.83,Shotgun,15,0
+26,13.79,Crossbow,13,0
+12,13.26,Katana,4,0
+24,14.81,Pistol,6,0
+36,12.75,Katana,5,0
+39,16.52,Baseball Bat,6,0
+13,15.27,Baseball Bat,11,1
+51,8.69,None,3,0
+70,5.33,Katana,13,0
+66,9.28,None,10,0
+34,15.67,Katana,13,1
+32,12.79,None,13,0
+67,6.9,Crossbow,9,0
+24,21.34,Pistol,3,1
+14,12.04,None,13,0
+24,21.53,Crossbow,14,1
+16,17.51,Crossbow,9,0
+39,18.38,Shotgun,14,1
+26,13.91,Shotgun,15,0
+56,9.29,Katana,13,0
+62,7.25,Pistol,11,0
+48,14.78,Baseball Bat,8,0
+65,6.3,Crossbow,7,0
+65,10.19,Pistol,0,0
+59,11.23,None,10,0
+67,7.46,Shotgun,12,1
+62,12.5,Pistol,13,0
+61,9.12,Crossbow,5,0
+52,13.1,None,5,0
+24,14.32,Crossbow,4,0
+62,6.43,Crossbow,8,0
+32,16.79,Baseball Bat,6,1
+15,15.29,Katana,0,1
+31,15.53,Pistol,2,0
+15,12.97,Crossbow,4,0
+57,14.25,Shotgun,7,0
+40,9.65,Baseball Bat,6,0
+43,8.89,Crossbow,12,0
+18,17.43,Baseball Bat,2,0
+14,16.38,Crossbow,3,1
+27,16.66,Pistol,4,1
+35,13.14,Pistol,2,0
+58,10.91,Shotgun,12,1
+14,18.96,Katana,2,1
+21,22.75,Shotgun,13,1
+52,5.63,Crossbow,14,0
+35,12.74,Baseball Bat,0,0
+16,12.75,Pistol,10,0
+73,11.28,None,0,0
+44,4.76,Pistol,6,0
+14,15.34,None,4,0
+58,8.63,Pistol,6,1
+29,20.11,Shotgun,2,0
+28,19.9,Baseball Bat,8,0
+23,16.7,Baseball Bat,9,1
+75,2.0,Katana,12,0
+44,10.48,Shotgun,6,0
+47,10.21,Katana,3,0
+51,6.82,Shotgun,6,0
+74,9.66,Katana,14,0
+46,7.44,Baseball Bat,3,0
+66,13.7,Shotgun,11,0
+20,20.89,Katana,5,0
+44,11.04,None,13,0
+57,10.59,Katana,0,1
+53,10.18,Katana,5,1
+21,17.91,Shotgun,11,1
+52,14.42,Pistol,0,0
+13,14.37,Crossbow,10,0
+53,11.81,Shotgun,2,1
+39,11.34,None,6,0
+47,12.91,Crossbow,2,0
+65,8.49,Crossbow,13,0
+52,7.86,Shotgun,6,1
+75,5.96,Katana,1,0
+65,6.85,Pistol,3,0
+53,8.57,None,12,0
+14,10.36,Baseball Bat,0,0
+12,13.59,Katana,9,1
+63,6.06,Pistol,1,0
+14,12.39,Pistol,15,0
+65,11.23,Crossbow,9,0
+56,11.7,Katana,2,0
+52,7.66,Katana,1,1
+70,8.06,Katana,3,0
+25,16.4,Pistol,7,1
+13,18.71,Shotgun,3,0
+67,11.75,Shotgun,5,1
+59,4.6,None,0,0
+18,17.18,Baseball Bat,1,1
+50,14.8,Pistol,8,0
+60,10.68,Baseball Bat,5,0
+70,5.99,Pistol,4,0
+30,22.24,None,13,0
+27,17.55,None,7,0
+74,12.13,Baseball Bat,10,0
+73,10.45,Shotgun,2,0
+49,12.59,Crossbow,2,0
+43,10.66,Crossbow,6,0
+21,15.13,Katana,1,1
+39,12.53,Katana,12,1
+25,12.36,Baseball Bat,6,0
+52,12.55,Baseball Bat,14,0
+25,20.7,Shotgun,7,0
+61,7.91,Katana,6,0
+36,20.29,Pistol,8,0
+51,6.13,None,3,0
+25,19.16,Crossbow,3,1
+70,12.01,Shotgun,8,1
+69,6.59,Baseball Bat,8,0
+22,14.84,Baseball Bat,13,1
+62,11.73,None,13,0
+18,16.12,Katana,8,1
+18,8.61,Crossbow,12,0
+66,5.27,Shotgun,9,1
+34,14.16,None,8,0
+75,2.0,None,13,0
+18,13.18,Crossbow,7,0
+40,8.97,Pistol,1,0
+46,10.69,Shotgun,2,0
+47,10.59,Shotgun,12,1
+24,16.86,Shotgun,8,1
+33,14.12,Shotgun,11,0
+48,12.91,Crossbow,0,1
+73,7.55,Crossbow,9,0
+42,15.69,Shotgun,10,1
+33,17.02,Shotgun,10,0
+30,17.3,Pistol,15,1
+14,23.11,Shotgun,8,0
+33,15.44,Crossbow,0,0
+72,14.38,None,0,0
+43,13.64,Katana,3,1
+14,13.55,None,9,0
+33,13.28,Shotgun,3,1
+54,14.73,Katana,15,0
+44,17.12,Crossbow,15,1
+70,8.8,Pistol,11,0
+54,13.6,None,15,0
+14,9.97,Shotgun,13,0
+30,10.35,Baseball Bat,15,1
+67,11.34,Baseball Bat,6,0
+36,13.42,Katana,3,0
+69,9.45,None,5,0
+56,7.65,Baseball Bat,12,0
+47,16.57,Baseball Bat,6,1
+55,5.38,None,3,0
+70,2.84,None,11,0
+13,17.93,Katana,4,1
+31,6.97,None,9,0
+32,15.74,Baseball Bat,15,1
+49,10.88,Pistol,14,1
+48,9.19,None,3,0
+51,10.2,Pistol,13,0
+12,10.86,Pistol,8,0
+48,16.03,None,4,0
+46,17.21,Shotgun,6,1
+22,13.34,Baseball Bat,7,1
+57,10.43,Shotgun,12,1
+24,11.82,Baseball Bat,9,0
+34,17.42,None,13,0
+53,13.54,None,4,0
+37,12.71,Baseball Bat,4,0
+37,13.65,Baseball Bat,9,1
+71,6.52,None,5,0
+67,2.74,Pistol,4,0
+52,15.24,None,11,0
+66,5.5,Katana,13,0
+71,4.52,Pistol,0,0
+65,7.55,Pistol,4,0
+50,13.99,Shotgun,11,1
+49,9.43,Pistol,12,1
+12,7.54,Katana,14,0
+22,12.74,Pistol,8,0
+25,17.27,Baseball Bat,3,0
+73,12.97,Crossbow,10,0
+27,11.82,Crossbow,1,0
+30,11.11,None,15,0
+31,10.26,Baseball Bat,9,0
+12,8.49,Katana,6,1
+12,17.02,Shotgun,3,0
+43,16.88,Shotgun,3,1
+68,7.93,Katana,1,0
+50,9.6,Katana,15,0
+42,17.97,None,8,0
+68,7.92,Crossbow,3,0
+14,17.07,Shotgun,4,0
+42,11.05,Shotgun,6,0
+49,11.33,Baseball Bat,3,0
+75,2.29,Baseball Bat,8,0
+25,17.89,Katana,13,1
+30,15.57,Pistol,9,1
+61,6.12,Pistol,9,1
+68,4.76,Pistol,11,0
+71,11.65,Crossbow,14,0
+32,20.52,Baseball Bat,6,1
+61,8.16,None,2,0
+31,15.0,Baseball Bat,10,1
+29,16.4,Baseball Bat,9,0
+20,15.44,Crossbow,15,1
+72,2.0,None,5,0
+45,13.28,Shotgun,10,0
+56,3.54,None,12,1
+15,11.8,Crossbow,5,0
+25,17.52,Katana,15,1
+41,14.6,Crossbow,7,0
+34,11.77,Crossbow,12,0
+65,6.62,Pistol,1,0
+26,14.02,Pistol,2,0
+59,8.89,None,0,0
+53,10.32,Pistol,14,0
+37,15.61,Shotgun,8,1
+48,9.85,Shotgun,6,0
+67,8.72,None,6,0
+15,15.52,Crossbow,3,1
+29,15.79,Pistol,11,0
+21,14.42,Baseball Bat,5,0
+75,6.54,Shotgun,6,0
+72,8.86,None,11,0
+29,17.72,Pistol,14,1
+60,14.45,Pistol,2,0
+50,8.03,Pistol,3,0
+18,13.28,None,10,1
+49,6.36,Baseball Bat,12,0
+20,17.79,Shotgun,9,1
+42,11.6,None,9,0
+19,15.42,None,3,0
+45,10.19,Crossbow,0,1
+65,7.02,Baseball Bat,6,0
+19,18.47,Shotgun,6,1
+54,12.28,Crossbow,1,0
+21,14.87,None,1,0
+21,17.5,Katana,2,0
+73,8.77,Shotgun,8,0
+25,14.83,Pistol,15,0
+56,5.39,Katana,15,1
+41,10.1,Pistol,1,1
+37,9.58,None,12,0
+14,17.29,None,15,1
+60,13.01,Crossbow,4,0
+66,12.56,None,4,0
+27,9.54,None,11,0
+55,13.21,Katana,1,1
+23,22.24,None,0,1
+17,17.74,Pistol,7,0
+21,8.75,Pistol,4,0
+48,16.7,Pistol,10,1
+43,12.53,Baseball Bat,4,0
+73,5.7,Crossbow,3,0
+21,16.55,Baseball Bat,6,0
+57,6.45,Shotgun,14,0
+58,9.41,None,9,0
+43,17.26,None,8,0
+25,17.87,Pistol,11,0
+74,6.38,Baseball Bat,2,0
+29,15.47,None,7,0
+38,9.86,Pistol,11,0
+30,14.55,Pistol,7,0
+70,2.1,Pistol,0,0
+16,17.27,Baseball Bat,8,0
+50,4.44,Pistol,1,0
+61,11.36,Katana,0,0
+61,11.74,Katana,1,0
+60,12.96,Shotgun,13,1
+51,11.06,Pistol,11,0
+55,12.75,Baseball Bat,6,0
+55,9.52,Crossbow,13,0
+19,11.24,Pistol,12,0
+48,15.99,None,14,0
+45,11.71,Shotgun,12,1
+42,8.37,Shotgun,0,1
+47,10.2,Pistol,7,0
+49,9.92,Baseball Bat,12,1
+47,12.99,Baseball Bat,8,0
+13,20.64,Pistol,9,0
+53,11.97,Baseball Bat,5,0
+14,14.42,Katana,0,0
+57,16.97,Katana,6,1
+22,18.34,Baseball Bat,10,0
+68,8.16,Shotgun,8,0
+47,10.16,Baseball Bat,15,1
+34,15.15,Shotgun,1,1
+16,14.0,Shotgun,14,0
+17,14.67,None,7,0
+45,15.94,Baseball Bat,0,0
+57,7.98,None,1,0
+56,11.34,Pistol,2,0
+26,18.65,None,2,1
+53,8.41,None,11,0
+65,5.53,Pistol,13,0
+30,14.55,Pistol,10,0
+58,8.02,Baseball Bat,13,0
+59,12.66,Katana,9,0
+32,11.59,Baseball Bat,1,0
+31,15.01,None,0,1
+39,20.84,Baseball Bat,11,0
+60,10.24,None,1,0
+31,16.54,Katana,2,0
+40,16.48,None,13,0
+27,14.21,None,1,0
+68,4.16,Baseball Bat,8,0
+49,11.73,Shotgun,10,1
+58,10.2,Shotgun,14,1
+26,10.95,Crossbow,7,0
+64,9.33,Baseball Bat,2,0
+21,18.41,Baseball Bat,15,0
+69,4.46,Katana,7,0
+28,16.71,None,7,0
+64,10.88,Crossbow,4,0
+48,13.16,Baseball Bat,10,1
+64,10.24,Katana,4,0
+37,12.87,Shotgun,14,1
+27,12.22,Katana,8,0
+72,5.26,Crossbow,3,0
+16,12.44,Katana,0,0
+21,14.96,Shotgun,12,0
+57,12.88,Shotgun,12,0
+42,8.66,Crossbow,9,1
+55,10.43,None,3,0
+17,11.21,Pistol,11,0
+64,5.98,Crossbow,14,0
+67,9.28,Baseball Bat,15,0
+35,10.43,Crossbow,2,0
+12,15.6,None,11,0
+70,2.94,Katana,10,0
+47,13.6,Pistol,7,0
+55,5.35,Pistol,13,0
+61,6.95,Baseball Bat,5,0
+17,20.09,Crossbow,6,0
+47,16.73,None,10,1
+48,10.16,Shotgun,3,1
+74,7.37,Katana,7,0
+48,15.01,Baseball Bat,3,0
+47,13.64,Shotgun,3,1
+33,13.58,Pistol,1,0
+36,11.55,Pistol,15,0
+15,16.6,Baseball Bat,6,1
+66,11.19,Crossbow,14,0
+70,12.15,Baseball Bat,3,0
+27,10.54,Katana,13,1
+23,11.84,Shotgun,8,0
+26,19.29,Baseball Bat,2,0
+40,8.35,Crossbow,2,0
+54,13.92,Baseball Bat,14,0
+21,14.56,Crossbow,10,0
+16,12.64,Katana,3,0
+52,11.22,Shotgun,1,0
+13,9.56,Shotgun,4,0
+40,15.47,Crossbow,6,1
+31,19.87,Katana,5,0
+48,14.01,Shotgun,6,0
+23,14.86,None,6,0
+20,10.39,Katana,6,0
+16,9.7,Katana,8,0
+42,8.61,Crossbow,11,0
+35,13.96,Baseball Bat,7,0
+74,6.54,Katana,12,0
+73,9.01,Baseball Bat,3,0
+48,6.01,Katana,14,1
+66,11.73,Pistol,5,0
+52,12.68,Crossbow,3,0
+62,7.62,Crossbow,4,0
+73,2.83,Katana,13,0
+15,17.75,Baseball Bat,8,0
+64,7.3,Pistol,10,0
+52,10.54,Katana,12,0
+66,8.95,Katana,8,0
+46,9.06,Katana,7,1
+17,13.55,Baseball Bat,14,0
+33,17.0,None,6,0
+26,18.09,None,10,1
+14,16.12,Crossbow,0,0
+23,12.13,Crossbow,10,0
+20,14.29,Crossbow,1,0
+58,8.21,None,6,0
+62,9.88,Crossbow,7,0
+32,15.61,Baseball Bat,10,1
+43,12.87,Pistol,1,0
+25,23.4,None,12,0
