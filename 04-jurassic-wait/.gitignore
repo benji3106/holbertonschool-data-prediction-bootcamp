@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets
+.env
+
+# Frontend
+node_modules/
+dist/
+
+# Système / éditeur
+.DS_Store
+.vscode/
