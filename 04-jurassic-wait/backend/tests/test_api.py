@@ -242,3 +242,22 @@ def test_real_mongodb_logging(client):
     document = collection.find_one(sort=[("_id", -1)])
     assert document["input"] == VALID_PAYLOAD
     assert isinstance(document["timestamp_utc"], datetime)  # vraie Date BSON
+
+
+# ---------------------------------------------------------------- CORS
+def test_cors_allows_local_frontend(client):
+    response = client.options(
+        "/predict",
+        headers={"Origin": "http://localhost:5173", "Access-Control-Request-Method": "POST",
+                 "Access-Control-Request-Headers": "content-type"},
+    )
+    assert response.status_code == 200
+    assert response.headers.get("access-control-allow-origin") == "http://localhost:5173"
+
+
+def test_cors_rejects_unknown_origin(client):
+    response = client.options(
+        "/predict",
+        headers={"Origin": "https://site-malveillant.example", "Access-Control-Request-Method": "POST"},
+    )
+    assert response.headers.get("access-control-allow-origin") is None

@@ -163,3 +163,36 @@ python -m pytest -v
 ```
 
 La variable d'environnement `MODEL_PATH` permet de charger un autre artefact (par défaut : `assets/jurassic_model.joblib`).
+
+## Frontend (React, Vite, Tailwind CSS)
+
+Interface visiteur : formulaire des conditions de visite et estimations des trois attractions, appelées sur l'API FastAPI.
+
+### Lancement local
+
+Prérequis : Node.js 20.19+ (ou 22.12+), API démarrée sur http://localhost:8000.
+
+```bash
+cd frontend
+npm ci
+npm run dev          # http://localhost:5173
+npm run build        # build de production dans frontend/dist
+```
+
+### Configuration
+
+| Variable | Où | Rôle | Valeur locale |
+|---|---|---|---|
+| `VITE_API_URL` | `frontend/.env` (optionnel) | URL de l'API **vue par le navigateur** | `http://localhost:8000` (par défaut) |
+| `CORS_ORIGINS` | `.env` racine (API) | Origines autorisées à appeler l'API | `http://localhost:5173,http://127.0.0.1:5173` |
+
+- `VITE_API_URL` est intégrée au code envoyé au navigateur : elle ne doit contenir **aucun secret**, et jamais un nom de service Docker (`http://backend:8000`), inconnu du navigateur.
+- Le CORS est limité à une liste explicite d'origines ; `*` n'est pas accepté.
+
+### Utilisation
+
+1. Choisir le jour, l'heure (9 h – 20 h), la météo et la période (vacances ou non).
+2. Cliquer sur **Estimer les temps d'attente** : une requête `POST /predict` est envoyée.
+3. Les trois estimations s'affichent ; l'attente la plus courte est mise en avant.
+
+En cas d'API injoignable, de réponse trop lente (10 s) ou d'erreur HTTP (422, 503), un message explique le problème et un bouton **Réessayer** permet de relancer la demande. Les estimations proviennent d'un modèle entraîné sur des données fictives et ne garantissent pas l'attente réelle.
