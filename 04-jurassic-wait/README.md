@@ -86,6 +86,35 @@ Aucun commit direct sur les branches durables.
 
 API FastAPI qui charge au démarrage le pipeline entraîné (`backend/assets/jurassic_model.joblib`) et estime les temps d'attente des trois attractions. Aucun entraînement n'est lancé par l'API.
 
+## Journalisation des prédictions
+
+Chaque réponse réussie de `POST /predict` crée **un document** dans `jurassic_park.prediction_logs` (collection distincte de `historical_waits`) :
+
+```json
+{
+  "input": {"day_of_week": "Saturday", "hour": 14, "weather": "Sunny", "is_school_holiday": 1},
+  "predictions": [
+    {"attraction_id": "t_rex_escape", "predicted_wait_time": 115.9},
+    {"attraction_id": "raptor_river", "predicted_wait_time": 86.3},
+    {"attraction_id": "jurassic_safari", "predicted_wait_time": 77.9}
+  ],
+  "model_name": "Random Forest",
+  "model_version": "1.0.0",
+  "timestamp_utc": ISODate("…")
+}
+```
+
+- **Configuration** : variable `MONGO_URI` (voir `.env.example`) — `mongodb://localhost:27017` en local, `mongodb://mongo:27017` dans Docker Compose. Aucune URI n'est codée en dur.
+- **Données personnelles** : aucune. Ni adresse IP, ni en-têtes, ni identité : seulement les conditions de visite, les estimations et la version du modèle.
+- **Requête invalide (422)** : rejetée avant le calcul, jamais journalisée.
+- **Panne de MongoDB** : l'API répond **503** (« Journal des prédictions indisponible : la prédiction n'a pas été enregistrée ») sans renvoyer de prédiction. Le détail technique est écrit dans les logs du serveur, sans la chaîne de connexion. Dès que la base revient, la journalisation reprend sans redémarrer l'API.
+
+### Ce que les logs permettent — et ne permettent pas — de suivre
+
+**Ils permettent** de retrouver chaque prévision consultée (quelles conditions, quelles estimations, à quel moment, avec quelle version du modèle), de mesurer l'usage du service (volume de demandes, conditions les plus consultées) et de comparer les prédictions avant et après un changement de version.
+
+**Ils ne permettent pas** de mesurer la précision réelle du modèle : ils contiennent des **estimations**, pas les temps d'attente **réellement observés** ensuite. Sans cette vérité terrain associée à chaque prédiction, on ne peut pas calculer de MAE de production, ni détecter une dégradation du modèle dans le temps.
+
 ### Installation et lancement
 
 ```bash
