@@ -12,6 +12,7 @@ import joblib
 import pandas as pd
 from dotenv import find_dotenv, load_dotenv
 from fastapi import Depends, FastAPI, HTTPException, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, RedirectResponse
 from pydantic import BaseModel, ConfigDict, Field
 from pymongo import ASCENDING, MongoClient
@@ -30,6 +31,14 @@ MODEL_PATH = Path(os.getenv("MODEL_PATH", DEFAULT_MODEL_PATH))
 MONGO_URI = os.getenv("MONGO_URI")
 MONGO_DB = os.getenv("MONGO_DB", "jurassic_park")
 LOGS_COLLECTION = "prediction_logs"
+
+# Origines (navigateur) autorisées à appeler l'API : liste explicite, jamais "*"
+DEFAULT_CORS_ORIGINS = "http://localhost:5173,http://127.0.0.1:5173"
+CORS_ORIGINS = [
+    origin.strip().rstrip("/")
+    for origin in os.getenv("CORS_ORIGINS", DEFAULT_CORS_ORIGINS).split(",")
+    if origin.strip() and origin.strip() != "*"
+]
 
 ATTRACTIONS = ("t_rex_escape", "raptor_river", "jurassic_safari")
 EXPECTED_FEATURES = {"attraction_id", "day_of_week", "hour", "weather", "is_school_holiday"}
@@ -145,6 +154,14 @@ app = FastAPI(
     description="Estimation des temps d'attente des attractions du parc (estimations, non garanties).",
     version="1.1.0",
     lifespan=lifespan,
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=CORS_ORIGINS,
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"],
+    allow_credentials=False,
 )
 
 

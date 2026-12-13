@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Oswald Variable", "Arial Narrow", "Segoe UI", sans-serif;
+  --color-jungle-950: #0b120d;
+  --color-jungle-900: #111c14;
+  --color-jungle-800: #18281c;
+  --color-jungle-700: #223a28;
+  --color-amber-glow: #f5b324;
+}
+
+html {
+  color-scheme: dark;
+  background: var(--color-jungle-950);
+}
+
+/* Bande de signalisation (style chantier / zone sécurisée) */
+@utility hazard-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--color-amber-glow) 0 12px,
+    #111 12px 24px
+  );
+}
+
+/* Léger grain de fond pour l'ambiance "écran de contrôle" */
+@utility scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgb(255 255 255 / 0.025) 0 1px,
+    transparent 1px 3px
+  );
+}
