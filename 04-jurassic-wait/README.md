@@ -81,3 +81,56 @@ Description des champs : `model_pipeline/data/dictionnaire_donnees.md`.
 
 Cycle : `feature/*` → PR vers `develop` → PR `develop` → `preprod` (recette) → PR `preprod` → `main` (production).
 Aucun commit direct sur les branches durables.
+
+## API de prédiction (backend)
+
+API FastAPI qui charge au démarrage le pipeline entraîné (`backend/assets/jurassic_model.joblib`) et estime les temps d'attente des trois attractions. Aucun entraînement n'est lancé par l'API.
+
+### Installation et lancement
+
+```bash
+cd backend
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+Documentation interactive : http://127.0.0.1:8000/docs
+
+### Routes
+
+| Méthode | Route | Rôle |
+|---|---|---|
+| GET | `/health` | `200 {"status": "ok", "model_version": "..."}` si le modèle est chargé, sinon `503` |
+| POST | `/predict` | Estimations des trois attractions pour des conditions de visite |
+
+### Contrat de `/predict`
+
+| Champ | Valeurs acceptées |
+|---|---|
+| `day_of_week` | `Monday` … `Sunday` |
+| `hour` | entier de 9 à 20 |
+| `weather` | `Sunny`, `Cloudy`, `Rainy`, `Storm` |
+| `is_school_holiday` | entier `0` ou `1` |
+
+Tout champ supplémentaire, valeur hors contrat ou mauvais type est rejeté avec **422**, sans appel au modèle.
+
+```bash
+curl -X POST http://127.0.0.1:8000/predict \
+  -H "Content-Type: application/json" \
+  -d '{"day_of_week": "Saturday", "hour": 14, "weather": "Sunny", "is_school_holiday": 1}'
+```
+
+Réponse : `predictions` (trois objets `attraction_id` / `predicted_wait_time` en minutes), `model_name`, `model_version`.
+
+> Les estimations sont des ordres de grandeur issus de l'historique, pas des temps d'attente garantis.
+
+### Tests
+
+```bash
+cd backend
+python -m pytest -v
+```
+
+La variable d'environnement `MODEL_PATH` permet de charger un autre artefact (par défaut : `assets/jurassic_model.joblib`).
