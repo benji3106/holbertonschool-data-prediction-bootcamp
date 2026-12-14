@@ -5,6 +5,7 @@ services:
     image: mongo:7.0
     restart: unless-stopped
     ports:
+      # Publication locale uniquement (notebook, Compass) ; les conteneurs passent par le réseau Compose
       - "127.0.0.1:27017:27017"
     volumes:
       - mongo_data:/data/db
@@ -14,6 +15,45 @@ services:
       timeout: 5s
       retries: 5
       start_period: 10s
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      # Nom du service sur le réseau Compose (valable entre conteneurs uniquement)
+      MONGO_URI: mongodb://mongo:27017
+      MONGO_DB: ${MONGO_DB:-jurassic_park}
+      CORS_ORIGINS: http://localhost:8080,http://127.0.0.1:8080
+    expose:
+      - "8000"   # accessible aux autres conteneurs, non publié sur le poste
+    depends_on:
+      mongo:
+        condition: service_healthy
+    healthcheck:
+      # /health renvoie 200 seulement si le modèle est chargé (urlopen lève une erreur sur 503)
+      test: ["CMD", "python", "-c", "import sys, urllib.request; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).status == 200 else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: /api   # chemin public, relayé par Nginx vers backend:8000
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/nginx-health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
 
 volumes:
   mongo_data:

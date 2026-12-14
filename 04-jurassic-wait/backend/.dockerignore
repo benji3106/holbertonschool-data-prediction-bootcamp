@@ -1,0 +1,13 @@
+# Environnements et caches locaux
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Tests et configuration de développement (inutiles dans l'image)
+tests/
+pytest.ini
+
+# Secrets et fichiers locaux
+.env
+.env.*
